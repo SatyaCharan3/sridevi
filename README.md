@@ -6,7 +6,7 @@ Iam ***SatyaCharan***
 
 # Project 
 
-I build this web site for simplify my mother work of note customers details.
+I build this `tailoring designs` website for simplify my mother work of note customers details.
 
 Basically this use for tailoring Designs customers see. and order designs
 
